@@ -29,6 +29,6 @@ export const PROJECT = {
     fxtwitter_cooldown_seconds: { type: "number", integer: true, min: 60, max: 21600 },
     account_only: "boolean",
   } as Readonly<Record<string, OptionSpec>>,
-  /** The environment variables the tools read besides the settings, which Codex forwards to the server after them. */
+  /** The environment variables the tools read besides the settings, which Codex forwards to the server after them. One that holds a credential is also in the Hermes plugin's `SECRET_VARIABLES`. */
   toolVariables: ["XDG_STATE_HOME", ...NETWORK_PASS] as readonly string[],
 } as const
